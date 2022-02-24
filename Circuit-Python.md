@@ -1,6 +1,17 @@
 ## Updating the PyCubedMini Board
 
-Follow instructions on [here](https://github.com/PyCubed-Mini/avionics-motherboard/blob/zac-updates/firmware/README.md)
+Based on the instructions [here](https://github.com/PyCubed-Mini/avionics-motherboard/blob/zac-updates/firmware/README.md)
+
+1. Connect the PyCubed-Mini board to your computer via USB.
+1. Quickly double click the "RESET" button on the board (only small black button on the board).
+When the board boots into BOOTLOADER mode, the LED should be bright and white.
+The board should also mount as `PYCUBEDBOOT`.
+1. Then drag and drop the update_bootloader.uf2 into the the `PYCUBEDBOOT` drive (do this). However, renaming it to `CURRENT.uf2` and replacing the current `CURRENT.uf2` file in the drive also worked. 
+The board should automatically reboot and update.
+1. Wait for the board to unmount, then remount in bootloader mode again. 
+1. Copy over `firmware.uf2` 
+1. The board should automatically reboot, and remount as `CIRCUITPY`
+1. If the libraries/code require updating also update the `lib` directory and the relevant python files. 
 
 ### Details
 Most all tutorials and quick start materials from https://pycubed.org/resources pertain to PyCubed Mini as well. When in doubt, look there for questions first.
