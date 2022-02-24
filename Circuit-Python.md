@@ -14,4 +14,4 @@ Once updated, your pycubedmini.py library will not work.
 
 See flight-software max-fsw branch for updated syntax. Copy entire lib directory from that repo and replace the lib directory on your board.
 
-Note on flight-software: we currently do not have access to this branch. However, importing the "firmware/pycubedminiv01/default" directory [here](https://github.com/PyCubed-Mini/avionics-motherboard/tree/zac-updates/firmware/pycubedminiv01/default) also works.
+Note on flight-software: we currently do not have access to this branch. However, importing the "firmware/pycubedminiv01/default/lib" directory [here](https://github.com/PyCubed-Mini/avionics-motherboard/tree/zac-updates/firmware/pycubedminiv01/default/lib) also works.
