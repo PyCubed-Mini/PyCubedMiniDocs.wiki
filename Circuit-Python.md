@@ -1,4 +1,12 @@
-## Updating the PyCubedMini Board
+# Using Vscode
+## Seting Up VSCode
+1. Install the [Circuit Python Extension](https://marketplace.visualstudio.com/items?itemName=joedevivo.vscode-circuitpython) for VSCode
+## Trouble shooting
+*  Opening the Serial Monitor Won't Work (Ubuntu)
+
+running `sudo chmod a+rw /dev/ttyACM0` (or whatever other serial port instead of `/dev/ttyACM0` fixed the issue temporarily)
+
+# Updating the PyCubedMini Board
 
 Based on the instructions [here](https://github.com/PyCubed-Mini/avionics-motherboard/blob/zac-updates/firmware/README.md)
 
@@ -13,7 +21,7 @@ The board should automatically reboot and update.
 1. The board should automatically reboot, and remount as `CIRCUITPY`
 1. If the libraries/code require updating also update the `lib` directory and the relevant python files. 
 
-## Most Current Versions
+# Most Current Versions
 
 Detailed instructions and troubleshooting [here](https://pycubed.org/Updating-PyCubed-cbc8b47a677549ed98fc5b23b5a04fac). This page will be replaced with the future PyCubedMini instruction set.
 
