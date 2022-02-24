@@ -1,6 +1,4 @@
-## Circuit Python
-
-# Updating the PyCubedMini Board
+## Updating the PyCubedMini Board
 
 Follow instructions on here (https://github.com/PyCubed-Mini/avionics-motherboard/blob/zac-updates/firmware/README.md)
 
