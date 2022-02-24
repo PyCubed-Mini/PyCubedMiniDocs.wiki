@@ -10,8 +10,6 @@ Updating from older CircuitPython firmware to 7.2. Put into bootloader mode, cop
 
 Note on putting the board into into bootloader mode - you should double click the reset button fast. Detailed instructions and troubleshooting [here](https://pycubed.org/Updating-PyCubed-cbc8b47a677549ed98fc5b23b5a04fac). Although this page is for PyCubed boards, the same instruction set applies to PyCubedMini boards.
 
-Once updated, your pycubedmini.py library will not work.
-
-See flight-software max-fsw branch for updated syntax. Copy entire lib directory from that repo and replace the lib directory on your board.
+Once updated, your pycubedmini.py library will not work. See flight-software max-fsw branch for updated syntax. Copy entire lib directory from that repo and replace the lib directory on your board.
 
 Note on flight-software: we currently do not have access to this branch. However, importing the "firmware/pycubedminiv01/default/lib" directory [here](https://github.com/PyCubed-Mini/avionics-motherboard/tree/zac-updates/firmware/pycubedminiv01/default/lib) also works.
