@@ -11,16 +11,20 @@ As suggested try changing the address from `0x69` to `0x68` in line 131 of `lib/
 PyCubed Beep-Sat Basic Guide can be found [here](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#65b0825774b24724b56933ab7703cf72).
 
 ## Installation
-1. Download the latest Beep-Sat code from its [GitHub Repo](https://github.com/pycubed/software_example_beepsat). Either download the zip or if you're familiar with git, fork & clone the repo.
-2. (Optional) With your PyCubed board plugged into your computer, backup your PYCUBED drive by copying its contents to a directory on your computer.
-3. Copy the files from `/software_example_beepsat/basic/` to your `PYCUBED` drive, overwriting any files when prompted.
+#### Step 1
+Download the latest Beep-Sat code from its [GitHub Repo](https://github.com/pycubed/software_example_beepsat). Either download the zip or if you're familiar with git, fork & clone the repo.
+#### Step 2
+(Optional) With your PyCubed board plugged into your computer, backup your PYCUBED drive by copying its contents to a directory on your computer.
+#### Step 3
+Copy the files from `/software_example_beepsat/basic/` to your `PYCUBED` drive, overwriting any files when prompted.
 
 **PyCubedMini Specific Instructions**
 * Copy the files from the most recent `flight-software lib` [directory](https://github.com/spacecraft-design-lab-2019/flight-software/tree/max-fsw/board-side/lib) to your `PYCUBED` driver, overwriting any files when prompted.
 * Change the import statement `from pycubed import cubesat` to `from pycubedmini import pocketqube as cubesat`. This ensures that you are importing the correct `Satellite` object from `pycubedmini.py`.
 * Look at the first bullet point under troubleshooting if applicable.
 
-4. Open a serial terminal.
+### Step 4
+Open a serial terminal.
 
 **PyCubedMini Specific Instructions**
 * At this point, you should get error messages on your terminal telling you that certain attributes being accessed by `Tasks` do not exist for your `Satellite` object. This is because there are a lot of initializations done on the `pycubed.py Satellite` object that are not part of the `pycubedmini.py` file. In order to fix this:
@@ -31,7 +35,8 @@ PyCubed Beep-Sat Basic Guide can be found [here](https://pycubed.org/Beep-Sat-ba
          `self.debug=True`
 * Save and observe the output as the beep-sat conducts its mission.
 
-5. After observing the output in the terminal for a few moments, start working through understanding each task by stepping through the code breakdown discussion (below) while opening and playing with its respective file in `/Tasks/task_filename.py.`
+#### Step 5
+After observing the output in the terminal for a few moments, start working through understanding each task by stepping through the code breakdown discussion (below) while opening and playing with its respective file in `/Tasks/task_filename.py.`
 
 ## Troubleshooting
 * Can't read from the IMU:
