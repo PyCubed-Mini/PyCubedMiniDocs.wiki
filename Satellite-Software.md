@@ -14,13 +14,15 @@ PyCubed Beep-Sat Basic Guide can be found [here](https://pycubed.org/Beep-Sat-ba
 1. Download the latest Beep-Sat code from its [GitHub Repo](https://github.com/pycubed/software_example_beepsat). Either download the zip or if you're familiar with git, fork & clone the repo.
 2. (Optional) With your PyCubed board plugged into your computer, backup your PYCUBED drive by copying its contents to a directory on your computer.
 3. Copy the files from `/software_example_beepsat/basic/` to your `PYCUBED` drive, overwriting any files when prompted.
+
 **PyCubedMini Specific Instructions**
 * Copy the files from the most recent `flight-software lib` [directory](https://github.com/spacecraft-design-lab-2019/flight-software/tree/max-fsw/board-side/lib) to your `PYCUBED` driver, overwriting any files when prompted.
 * Change the import statement `from pycubed import cubesat` to `from pycubedmini import pocketqube as cubesat`. This ensures that you are importing the correct `Satellite` object from `pycubedmini.py`.
 * Look at the first bullet point under troubleshooting if applicable.
 
 4. Open a serial terminal.
-**PyCubedMini Specific Instructions
+
+**PyCubedMini Specific Instructions**
 At this point, you should get error messages on your terminal telling you that certain attributes being accessed by `Tasks` do not exist for your `Satellite` object. This is because there are a lot of initializations done on the `pycubed.py Satellite` object that are not part of the `pycubedmini.py` file. In order to fix this:
 * Copy the following lines (taken from the `__init__` function in `pycubed.py`) into the `__init__` function in `pycubedmini.py`:
         `self.data_cache={}`
