@@ -8,7 +8,7 @@ As suggested try changing the address from `0x69` to `0x68` in line 131 of `lib/
 
 # Running Basic BeepSat Code on PyCubedMini Boards
 ## Resources
-PyCubed Beep-Sat Basic Guide can be found here(https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#65b0825774b24724b56933ab7703cf72).
+PyCubed Beep-Sat Basic Guide can be found [here](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#65b0825774b24724b56933ab7703cf72).
 
 ## Downloads
 
