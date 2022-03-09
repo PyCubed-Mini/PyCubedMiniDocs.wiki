@@ -31,11 +31,8 @@ Open a serial terminal.
 * Copy the following lines (taken from the `__init__` function in `pycubed.py`) into the `__init__` function in `pycubedmini.py`:
 
          self.data_cache={}
-
          self.filenumbers={}
-
          self.vlowbatt=6.0
-
          self.debug=True
 
 * Save and observe the output as the beep-sat conducts its mission.
