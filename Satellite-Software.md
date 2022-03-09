@@ -23,7 +23,7 @@ Copy the files from `/software_example_beepsat/basic/` to your `PYCUBED` drive, 
 * Change the import statement `from pycubed import cubesat` to `from pycubedmini import pocketqube as cubesat`. This ensures that you are importing the correct `Satellite` object from `pycubedmini.py`.
 * Look at the first bullet point under troubleshooting if applicable.
 
-### Step 4
+#### Step 4
 Open a serial terminal.
 
 **PyCubedMini Specific Instructions**
