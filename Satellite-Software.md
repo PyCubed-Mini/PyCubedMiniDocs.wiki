@@ -23,12 +23,12 @@ PyCubed Beep-Sat Basic Guide can be found [here](https://pycubed.org/Beep-Sat-ba
 4. Open a serial terminal.
 
 **PyCubedMini Specific Instructions**
-At this point, you should get error messages on your terminal telling you that certain attributes being accessed by `Tasks` do not exist for your `Satellite` object. This is because there are a lot of initializations done on the `pycubed.py Satellite` object that are not part of the `pycubedmini.py` file. In order to fix this:
+* At this point, you should get error messages on your terminal telling you that certain attributes being accessed by `Tasks` do not exist for your `Satellite` object. This is because there are a lot of initializations done on the `pycubed.py Satellite` object that are not part of the `pycubedmini.py` file. In order to fix this:
 * Copy the following lines (taken from the `__init__` function in `pycubed.py`) into the `__init__` function in `pycubedmini.py`:
-        `self.data_cache={}`
-        `self.filenumbers={}`
-        `self.vlowbatt=6.0`
-        `self.debug=True`
+         `self.data_cache={}`
+         `self.filenumbers={}`
+         `self.vlowbatt=6.0`
+         `self.debug=True`
 * Save and observe the output as the beep-sat conducts its mission.
 
 5. After observing the output in the terminal for a few moments, start working through understanding each task by stepping through the code breakdown discussion (below) while opening and playing with its respective file in `/Tasks/task_filename.py.`
