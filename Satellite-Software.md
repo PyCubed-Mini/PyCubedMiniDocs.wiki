@@ -15,19 +15,19 @@ PyCubed Beep-Sat Basic Guide can be found [here](https://pycubed.org/Beep-Sat-ba
 2. (Optional) With your PyCubed board plugged into your computer, backup your PYCUBED drive by copying its contents to a directory on your computer.
 3. Copy the files from `/software_example_beepsat/basic/` to your `PYCUBED` drive, overwriting any files when prompted.
 #### PyCubedMini Specific Instructions
-a. Copy the files from the most recent `flight-software lib` [directory](https://github.com/spacecraft-design-lab-2019/flight-software/tree/max-fsw/board-side/lib) to your `PYCUBED` driver, overwriting any files when prompted.
-b. Change the import statement `from pycubed import cubesat` to `from pycubedmini import pocketqube as cubesat`. This ensures that you are importing the correct `Satellite` object from `pycubedmini.py`.
-c. Look at the first bullet point under troubleshooting if applicable.
+* Copy the files from the most recent `flight-software lib` [directory](https://github.com/spacecraft-design-lab-2019/flight-software/tree/max-fsw/board-side/lib) to your `PYCUBED` driver, overwriting any files when prompted.
+* Change the import statement `from pycubed import cubesat` to `from pycubedmini import pocketqube as cubesat`. This ensures that you are importing the correct `Satellite` object from `pycubedmini.py`.
+* Look at the first bullet point under troubleshooting if applicable.
 
 4. Open a serial terminal.
 #### PyCubedMini Specific Instructions
 At this point, you should get error messages on your terminal telling you that certain attributes being accessed by `Tasks` do not exist for your `Satellite` object. This is because there are a lot of initializations done on the `pycubed.py Satellite` object that are not part of the `pycubedmini.py` file. In order to fix this:
-a. Copy the following lines (taken from the `__init__` function in `pycubed.py`) into the `__init__` function in `pycubedmini.py`:
+* Copy the following lines (taken from the `__init__` function in `pycubed.py`) into the `__init__` function in `pycubedmini.py`:
         `self.data_cache={}`
         `self.filenumbers={}`
         `self.vlowbatt=6.0`
         `self.debug=True`
-b. Save and observe the output as the beep-sat conducts its mission.
+* Save and observe the output as the beep-sat conducts its mission.
 
 5. After observing the output in the terminal for a few moments, start working through understanding each task by stepping through the code breakdown discussion (below) while opening and playing with its respective file in `/Tasks/task_filename.py.`
 
