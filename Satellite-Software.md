@@ -50,6 +50,9 @@ Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e19
 #### Report Time Since Boot Task
 Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#ef53f6ad279741c0b4726392ffb2c548)
 #### Transmit Beacon Packet and Listen Task
+Due to differences between the PyCubed and PyCubedMini boards, we must make some alterations to the `beacon_task.py` and `pycubed_rfm9x.py` files. 
+* Note: the `pycubed_rfm9x.py` file is the version taken from the most recent `flight-software lib` directory](https://github.com/spacecraft-design-lab-2019/flight-software/tree/max-fsw/board-side/lib), NOT the version in the Beep-Sat code [GitHub Repo](https://github.com/pycubed/software_example_beepsat).
+
 Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#4450f6b18a23481fa98ab7ef0691d06c)
 
 
