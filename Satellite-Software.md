@@ -40,6 +40,14 @@ Open a serial terminal.
 #### Step 5
 After observing the output in the terminal for a few moments, start working through understanding each task by stepping through the code breakdown discussion (below) while opening and playing with its respective file in `/Tasks/task_filename.py.`
 
+## Tasks
+#### Blink LED Task
+Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#556f3c60ec6041e59f6dde41a915cc18)
+#### Report IMU Data Task
+#### Monitor Battery Voltage Task
+#### Report Time Since Boot Task
+#### Transmit Beacon Packet and Listen Task
+
 ## Troubleshooting
 * Can't read from the IMU:
 As suggested try changing the address from `0x69` to `0x68` in line 131 of `lib/pycubedmini.py`
