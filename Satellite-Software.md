@@ -57,14 +57,23 @@ Necessary Changes:
 2. Copy and paste the below function `await_rx` after the function `rx_done` (line 629) in the `RFM9x` class of file `beacon_task.py`.
 
     async def await_rx(self,timeout=60):
+
         _t=time.monotonic()+timeout
+
         while not self.rx_done():
+
             if time.monotonic() < _t:
+
                 yield
+
             else:
+
                 # Timed out
+
                 return False
+
         # Received something
+
         return True
 
 Details on the `beacon_task.py` file can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#4450f6b18a23481fa98ab7ef0691d06c)
