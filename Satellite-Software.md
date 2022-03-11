@@ -44,9 +44,14 @@ After observing the output in the terminal for a few moments, start working thro
 #### Blink LED Task
 Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#556f3c60ec6041e59f6dde41a915cc18)
 #### Report IMU Data Task
+Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#6b6de30127f1402ca225b9441edc8661)
 #### Monitor Battery Voltage Task
+Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#5ff54ce7f80b41c1ade873d2ab71b327)
 #### Report Time Since Boot Task
+Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#ef53f6ad279741c0b4726392ffb2c548)
 #### Transmit Beacon Packet and Listen Task
+Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#4450f6b18a23481fa98ab7ef0691d06c)
+
 
 ## Troubleshooting
 * Can't read from the IMU:
