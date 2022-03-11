@@ -30,10 +30,12 @@ Open a serial terminal.
 * At this point, you should get error messages on your terminal telling you that certain attributes being accessed by `Tasks` do not exist for your `Satellite` object. This is because there are a lot of initializations done on the `pycubed.py Satellite` object that are not part of the `pycubedmini.py` file. In order to fix this:
 * Copy the following lines (taken from the `__init__` function in `pycubed.py`) into the `__init__` function in `pycubedmini.py`:
 
+```
          self.data_cache={}
          self.filenumbers={}
          self.vlowbatt=6.0
          self.debug=True
+```
 
 * Save and observe the output as the beep-sat conducts its mission.
 
@@ -56,25 +58,18 @@ Necessary Changes:
 1. In the `beacon_task.py` file, change all references to `radio1` to `radio`. The PyCubedMini library's version of the `Satellite` class has no field named `radio1`, and rather refers to the radio attached on the board as `radio`.
 2. Copy and paste the below function `await_rx` after the function `rx_done` (line 629) in the `RFM9x` class of file `beacon_task.py`:
 
+```
     async def await_rx(self,timeout=60):
-
         _t=time.monotonic()+timeout
-
         while not self.rx_done():
-
             if time.monotonic() < _t:
-
                 yield
-
             else:
-
                 # Timed out
-
                 return False
-
         # Received something
-
         return True
+```
 
 Details on the `beacon_task.py` file can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#4450f6b18a23481fa98ab7ef0691d06c)
 
