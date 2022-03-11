@@ -42,18 +42,32 @@ After observing the output in the terminal for a few moments, start working thro
 
 ## Tasks
 #### Blink LED Task
-Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#556f3c60ec6041e59f6dde41a915cc18)
+Details on the `blink_task.py` file can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#556f3c60ec6041e59f6dde41a915cc18)
 #### Report IMU Data Task
-Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#6b6de30127f1402ca225b9441edc8661)
+Details on the `imu_task.py` file can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#6b6de30127f1402ca225b9441edc8661)
 #### Monitor Battery Voltage Task
-Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#5ff54ce7f80b41c1ade873d2ab71b327)
+Details on the `battery_task.py` file can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#5ff54ce7f80b41c1ade873d2ab71b327)
 #### Report Time Since Boot Task
-Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#ef53f6ad279741c0b4726392ffb2c548)
+Details on the `time_task.py` file can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#ef53f6ad279741c0b4726392ffb2c548)
 #### Transmit Beacon Packet and Listen Task
 Due to differences between the PyCubed and PyCubedMini boards, we must make some alterations to the `beacon_task.py` and `pycubed_rfm9x.py` files. 
 * Note: the `pycubed_rfm9x.py` file is the version taken from the most recent `flight-software lib` [directory](https://github.com/spacecraft-design-lab-2019/flight-software/tree/max-fsw/board-side/lib), NOT the version in the Beep-Sat code [GitHub Repo](https://github.com/pycubed/software_example_beepsat).
+Necessary Changes:
+1. In the `beacon_task.py` file, change all references to `radio1` to `radio`. The PyCubedMini library's version of the `Satellite` class has no field named `radio1`, and rather refers to the radio attached on the board as `radio`.
+2. Copy and paste the below function `await_rx` after the function `rx_done` (line 629) in the `RFM9x` class of file `beacon_task.py`.
 
-Details can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#4450f6b18a23481fa98ab7ef0691d06c)
+    async def await_rx(self,timeout=60):
+        _t=time.monotonic()+timeout
+        while not self.rx_done():
+            if time.monotonic() < _t:
+                yield
+            else:
+                # Timed out
+                return False
+        # Received something
+        return True
+
+Details on the `beacon_task.py` file can be found at [this link.](https://pycubed.org/Beep-Sat-basic-a3074e1925d74835bd3e2e3543819981#4450f6b18a23481fa98ab7ef0691d06c)
 
 
 ## Troubleshooting
