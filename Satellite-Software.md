@@ -56,7 +56,7 @@ Due to differences between the PyCubed and PyCubedMini boards, we must make some
 * Note: the `pycubed_rfm9x.py` file is the version taken from the most recent `flight-software lib` [directory](https://github.com/spacecraft-design-lab-2019/flight-software/tree/max-fsw/board-side/lib), NOT the version in the Beep-Sat code [GitHub Repo](https://github.com/pycubed/software_example_beepsat).
 Necessary Changes:
 1. In the `beacon_task.py` file, change all references to `radio1` to `radio`. The PyCubedMini library's version of the `Satellite` class has no field named `radio1`, and rather refers to the radio attached on the board as `radio`.
-2. Copy and paste the below function `await_rx` after the function `rx_done` (line 629) in the `RFM9x` class of file `beacon_task.py`:
+2. Copy and paste the below function `await_rx` after the function `rx_done` (line 629) in the `RFM9x` class of file `pycubed_rfm9x.py`:
 
 ```
     async def await_rx(self,timeout=60):
