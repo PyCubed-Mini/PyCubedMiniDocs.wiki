@@ -19,3 +19,6 @@ We tried assembling the antenna design as shown in this image.
 
 * Use larger surface mount pad
 * Consider different orientation of the antenna so that there won't be a bend that could create structural integrity issues.
+![IMG_3598](https://user-images.githubusercontent.com/42213922/169415343-313503b1-1452-44d2-939b-4dc61d162922.jpeg)
+![IMG_3599](https://user-images.githubusercontent.com/42213922/169415389-c3a969f6-f798-46c5-83af-2dc72252963a.jpeg)
+
