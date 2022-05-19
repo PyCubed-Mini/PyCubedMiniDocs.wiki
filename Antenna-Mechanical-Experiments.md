@@ -4,12 +4,18 @@ We tried assembling the antenna design as shown in this image.
 
 ### Issues we found
 
-* ...
+* Tape measure gets brittle under soldering iron heat.
+* Snapped after soldering onto the PCB
+* Hard to create full contact between the surface mount and the antenna bit.
 
 ### Things we learned about attaching the antenna
 
-* ...
+* May need to create surface mount on PCB (Z- Board) larger to get easier access to the pad
+* May need to consider using a reflow oven to get even attachment. However, this may lead to further heat exposure issues with the antenna and cause it to break
 
 
 ## New idea for antenna mounting
 ![image](https://user-images.githubusercontent.com/29437542/169313037-b2975c4f-7040-4b46-9ab8-13564e9db4ee.png)
+
+* Use larger surface mount pad
+* Consider different orientation of the antenna so that there won't be a bend that could create structural integrity issues.
