@@ -34,4 +34,5 @@ Although the antenna was placed under less actual heat exposure, it may be easie
 <img width="525" alt="Screen Shot 2022-05-24 at 5 56 23 PM" src="https://user-images.githubusercontent.com/42213922/170138868-6f4272fa-c799-4fec-8792-3124131c7fbb.png">
 
 
+<img width="516" alt="Screen Shot 2022-05-24 at 5 58 51 PM" src="https://user-images.githubusercontent.com/42213922/170139170-bd632f23-011a-40e3-abfe-85ef3a2b1bc7.png">
 
