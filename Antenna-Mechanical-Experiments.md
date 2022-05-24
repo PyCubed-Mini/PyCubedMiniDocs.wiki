@@ -22,3 +22,16 @@ We tried assembling the antenna design as shown in this image.
 ![IMG_3598](https://user-images.githubusercontent.com/42213922/169415343-313503b1-1452-44d2-939b-4dc61d162922.jpeg)
 ![IMG_3599](https://user-images.githubusercontent.com/42213922/169415389-c3a969f6-f798-46c5-83af-2dc72252963a.jpeg)
 
+
+# 24-May-2022
+### Tests Ran:
+Used solder paste instead of actual solder. Cleaned up surface amounts from old solder and placed solder paste, put antennas on top
+### Results: 
+Got a much cleaner and even coat of solder. Easier to fasten the antenna on and placed the antennas themselves under less actual heat exposure
+### Roadblocks:
+Although the antenna was placed under less actual heat exposure, it may be easier to just use larger surface mounts under the antenna so that there is minimal contact between the soldering iron and the antenna. 
+
+<img width="525" alt="Screen Shot 2022-05-24 at 5 56 23 PM" src="https://user-images.githubusercontent.com/42213922/170138868-6f4272fa-c799-4fec-8792-3124131c7fbb.png">
+
+
+
