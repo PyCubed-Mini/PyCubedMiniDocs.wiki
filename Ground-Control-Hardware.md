@@ -14,7 +14,8 @@ The following hardware was used
 note: The pinout on the silkscreen did not match the pinout shown in the [datasheet](https://www.ebyte.com/en/downpdf.aspx?id=1624). Through the [TinyGS telegram group](https://t.me/joinchat/DmYSElZahiJGwHX6jCzB3Q) I found out that the pinout on the datasheet is actually the correct one. They were also very helpful with other software related issues. 
 
 # Schematic 
-![Schematic Diagram](https://user-images.githubusercontent.com/105458846/170147732-6224d6e5-2fa8-4303-b873-fefa7730095c.png)
+<img src="https://user-images.githubusercontent.com/105458846/170147732-6224d6e5-2fa8-4303-b873-fefa7730095c.png" width=75% height=75%>
+
 
 The diagram below clarifies the discrepancies between the pinout on the silkscreen and datasheet.  
 (This image was provided by Juan from the TinyGS Telegram Group)
@@ -28,6 +29,7 @@ A PCB was designed and manufactured for the ground station.
 
 # Antenna
 An [Eggbeater Antenna from M2](https://www.dxengineering.com/parts/msq-eb432rk70cm) was used for the 433Mhz Station
+
 <img src="https://static.dxengineering.com/global/images/prod/xlarge/msq-eb432rk70cm_xl.jpg" width=25% height=25%>
 
 # Weatherproofing
