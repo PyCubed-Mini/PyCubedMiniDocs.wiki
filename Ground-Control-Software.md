@@ -1,1 +1,14 @@
-## Ground Control Software
+# Flashing the ESP
+The ESP32 was flashed with the [TinyGS firmware](https://github.com/G4lile0/tinyGS/wiki/Quick-Start) and configured with the MQTT credentials, wifi credentials, etc as shown on the [TinyGS configuration page](https://github.com/G4lile0/tinyGS/wiki/Ground-Station-configuration)
+
+The default firmware isn't compatible with the E32-400M30S and needs to be modified in order to use the full 1W transmitting power. 
+
+While the software can be modified before uploading using Platformio, it was easier to just give the station a software update over the air using the modified file through the TinyGS configuration dashboard.  
+### **This means that the software of the ground station should not be updated to any newer software versions without them also being modified as it would disable the transmitting abilities of the GS**
+
+note: This file and was provided by Juan from the TinyGS Telegram Server
+
+# Operating the GS
+The GS can be operated through the TinyGS portal. It can be manually tuned to these settings for our satellite boards.
+![Screenshot 2022-05-23 at 1 58 37 PM](https://user-images.githubusercontent.com/105458846/170347845-cf853d5b-6af5-492f-8e68-72ab28c1c57a.png)
+
