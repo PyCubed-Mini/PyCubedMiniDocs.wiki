@@ -4,7 +4,7 @@ The ESP32 was flashed with the [TinyGS firmware](https://github.com/G4lile0/tiny
 The default firmware isn't compatible with the E32-400M30S and needs to be modified in order to use the full 1W transmitting power. 
 
 While the software can be modified before uploading using Platformio, it was easier to just give the station a software update over the air using the modified file through the TinyGS configuration dashboard.  
-### **This means that the software of the ground station should not be updated to any newer software versions without them also being modified as it would disable the transmitting abilities of the GS**
+**IMPORTANT NOTE: This means that the software of the ground station should NOT be updated to any newer software versions without them also being modified as it would disable the transmitting abilities of the GS**
 
 note: This file and was provided by Juan from the TinyGS Telegram Server
 
