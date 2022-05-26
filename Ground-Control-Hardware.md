@@ -23,7 +23,7 @@ The diagram below clarifies the discrepancies between the pinout on the silkscre
 ![Schematic diagram with pictures](https://user-images.githubusercontent.com/105458846/170147790-aa0f92f7-8721-4a44-ad39-d63a27087c9a.jpg)
 
 # PCB
-A PCB was designed and manufactured for the ground station.
+A PCB was designed and manufactured for the ground station. The KiCAD files can be found [here](https://github.com/PyCubed-Mini/GroundStationTinyGS/tree/main/TinyGS_PCB/test_project)
 
 ![TinyGS PCB design](https://user-images.githubusercontent.com/105458846/170148558-f64edc12-7387-48e7-91f8-e64bea1df6e7.png)
 
