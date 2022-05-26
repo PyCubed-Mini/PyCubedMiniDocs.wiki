@@ -36,3 +36,13 @@ Although the antenna was placed under less actual heat exposure, it may be easie
 
 <img width="516" alt="Screen Shot 2022-05-24 at 5 58 51 PM" src="https://user-images.githubusercontent.com/42213922/170139170-bd632f23-011a-40e3-abfe-85ef3a2b1bc7.png">
 
+# 25-May-2022
+###Testing
+Testing the stability of the solderpaste by moving the antenna in different directions, mainly to test if it could handle the stress of being bent when attached to the burn wire. 
+###Problems
+When bending it the solder-paste came off, detaching the antenna from the Z- board.
+###Solutions
+Test using the solder paste again, but have the hole punch and punch a hole through the antenna to create a tighter hold
+Make the pads wider so it is easier to install the antenna with solder-paste and may also make it easier to use regular solder. 
+<img width="926" alt="Screen Shot 2022-05-26 at 12 21 01 PM" src="https://user-images.githubusercontent.com/42213922/170530543-134dad85-2f9a-4d7c-9fde-c9c8499439d8.png">
+
