@@ -46,3 +46,12 @@ Test using the solder paste again, but have the hole punch and punch a hole thro
 Make the pads wider so it is easier to install the antenna with solder-paste and may also make it easier to use regular solder. 
 <img width="926" alt="Screen Shot 2022-05-26 at 12 21 01 PM" src="https://user-images.githubusercontent.com/42213922/170530543-134dad85-2f9a-4d7c-9fde-c9c8499439d8.png">
 
+# 31-May-2022
+###Work done
+Used the hole punch to place holes in the antenna, applied solderpaste to the surface of each pad, screwed the antenna on, melted the solder paste.
+###Issues
+This test was a little messy because the holes were not in the correct place. Also, since I did not scratch the paint off the surface of the antenna, the heat wasn't properly conducted through so I could not tell if the solder paste properly melted.
+###Improvements for next time
+Make holes more centered and clean the paint off the top of the antenna to give a more conductive surface for the soldering iron.
+<img width="438" alt="Screen Shot 2022-05-31 at 5 39 07 PM" src="https://user-images.githubusercontent.com/42213922/171288855-58bfa29e-55a1-4df0-ba9a-21027029a611.png">
+
