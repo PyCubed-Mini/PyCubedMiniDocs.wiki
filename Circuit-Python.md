@@ -21,7 +21,7 @@ The board should automatically reboot and update.
 1. The board should automatically reboot, and remount as `CIRCUITPY`
 1. If the libraries/code require updating also update the `lib` directory and the relevant python files. 
 
-# Most Current Versions
+# Instructions from past documentation
 
 Detailed instructions and troubleshooting [here](https://pycubed.org/Updating-PyCubed-cbc8b47a677549ed98fc5b23b5a04fac). This page will be replaced with the future PyCubedMini instruction set.
 
