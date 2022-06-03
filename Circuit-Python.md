@@ -19,7 +19,13 @@ The board should automatically reboot and update.
 1. Wait for the board to unmount, then remount in bootloader mode again. 
 1. Copy over [firmware.uf2](https://github.com/PyCubed-Mini/avionics-motherboard/blob/zac-updates/firmware/pycubedminiv02/firmware.uf2)
 1. The board should automatically reboot, and remount as `CIRCUITPY`
-1. If the libraries/code require updating also update the `lib` directory and the relevant python files. 
+1. If the libraries/code require updating also update the `lib` directory and the relevant python files.
+
+# Mainboard v03 Update Changes
+Versions 1 and 2 of the PyCubed-Mini bootloader and firmware was configured for the ATSAMD51J20A microcontroller. Due to the ongoing global chip shortage, we have been forced to harvest ATSAMD51 chips from Adafruit's Feather M4 boards. These boards ship with the ATSAMD51J19A version of the MCU, which features 512KB of memory (as opposed to 1024 on the 20A version) and 192KB of SRAM (as opposed to 256KB on the 20A version). This requires for the following edits to the circuitpython config files:
+
+## Bootloader
+
 
 # Instructions from past documentation
 
