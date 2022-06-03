@@ -22,10 +22,25 @@ The board should automatically reboot and update.
 1. If the libraries/code require updating also update the `lib` directory and the relevant python files.
 
 # Mainboard v03 Update Changes
-Versions 1 and 2 of the PyCubed-Mini bootloader and firmware was configured for the ATSAMD51J20A microcontroller. Due to the ongoing global chip shortage, we have been forced to harvest ATSAMD51 chips from Adafruit's Feather M4 boards. These boards ship with the ATSAMD51J19A version of the MCU, which features 512KB of memory (as opposed to 1024 on the 20A version) and 192KB of SRAM (as opposed to 256KB on the 20A version). This requires for the following edits to the circuitpython config files:
+Versions 1 and 2 of the PyCubed-Mini bootloader and firmware was configured for the ATSAMD51J20A microcontroller. Due to the ongoing global chip shortage, we have been forced to harvest ATSAMD51 chips from Adafruit's Feather M4 boards. These boards ship with the ATSAMD51J19A version of the MCU, which features 512KB of memory (as opposed to 1024 on the 20A version) and 192KB of SRAM (as opposed to 256KB on the 20A version). This requires for the following edits to the CircuitPython config files:
 
 ## Bootloader
-
+#### board.mk
+* Changed CHIP_VARIANT to SAMD51J19A
+#### board_config.h
+* Changed PRODUCT_NAME to PyCubedMiniv03
+* Changed BOARD_ID to PyCubedMini_v03_J19
+## Firmware
+#### board.c
+* Updates to this file are only relevant to replacing deprecated and changed functionality in the newest versions of CircuitPython. The most significant change is that of replacing all instances of pulseio to pwmio
+#### mpconfigboard.h
+* Changed MICROPY_HW_MCU_NAME to samd51J19
+* Delete #define CIRCUITPY_INTERNAL_NVM_SIZE
+* Delete #define BOARD_FLASH_SIZE
+#### mpconfigboard.mk
+* Changed CHIP_VARIANT to SAMD51J19A
+#### pins.c
+* Changed #include "boards/board.h" to #include "supervisor/board.h" to work with new versions of CircuitPython
 
 # Instructions from past documentation
 
